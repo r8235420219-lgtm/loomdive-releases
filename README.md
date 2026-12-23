@@ -1,13 +1,31 @@
 # LoomDive Releases
 
-Binary APK releases only (**no source code** stored in this repository).
+Public **APK-only** distribution for **LoomDive** (Android AI phone-control agent).
 
-## Latest Release: [LoomDive 4.2.0](https://github.com/r8235420219-lgtm/loomdive-releases/releases/tag/v4.2.0)
-- **Direct download:** [LoomDive-4.2.0.apk](https://github.com/r8235420219-lgtm/loomdive-releases/releases/download/v4.2.0/LoomDive-4.2.0.apk) (Android 11+ / `minSdk 30`, `targetSdk 35`)
-- **SHA-256:** `8bda63840711f63f1e35136a153b10c7596d3bdf3d748256dd7a02f1b3c6e690`
+No source code, keystores, or credentials are published in this repository.
 
-### Highlights
-- **4.2.0:** 0 Android Lint errors, API 34/35 FGS & boot safety, async non-blocking bridge, dedicated Live Voice playback queue, lazy OCR & live Silero VAD scoring, clean double-tap orb, instant warm MediaProjection capture.
-- **4.1.0:** Snappy 70–180 ms cursor, `TTS_SERVICE` manifest query + `USAGE_MEDIA` audio + OpenAI TTS fallback, HTTP 503 retries + text-only custom model fallback.
-- **4.0.0:** 5-tab flagship Jarvis UI, persistent SQLite chat, Tabs Control Center, searchable Memory with two-way tick boxes, Visual Workflows, AI Health deck & animated switches.
-- **3.4.0:** Loop-free opt-in mic, fuzzy `open youtube` + web fallback, full memory injection, BAL-safe Jarvis Tabs.
+## Latest Release — v4.3.0
+
+- **Direct APK download:** [LoomDive-4.3.0.apk](https://github.com/r8235420219-lgtm/loomdive-releases/releases/latest/download/LoomDive-4.3.0.apk)
+- **Release page:** [LoomDive v4.3.0](https://github.com/r8235420219-lgtm/loomdive-releases/releases/tag/v4.3.0)
+- **Size:** `64,072,863` bytes (`versionCode 12`, `minSdk 30`, `targetSdk 35`)
+- **SHA-256:** `4aec4d556629f287ae05cc7accb7c9dcbb9a660365e4df45658040538fb82223`
+- **Signing cert SHA-256:** `d0daa7d60f0a4395301d4967ffc0ae54d8551d6d4abc27cf10575a66df0d4b86`
+
+## Quick Setup for OpenAI-Compatible Providers (e.g. Groq)
+
+1. Open **Settings → 1 · AI & OpenAI-Compatible Endpoint**.
+2. Tap **Groq** preset (or choose **Custom OpenAI-compatible**).
+3. Base URL: `https://api.groq.com/openai/v1`
+4. Model ID: `openai/gpt-oss-120b` (text-only — turn off **Send screenshots** for fastest replies).
+5. Enter your own API key, tap **Save**, then **Test Key**.
+
+## Voice Verification (No Speakers Needed)
+
+Open **Settings → 2 · Voice & Audio → Test Voice (TTS WAV)** to synthesize a WAV via Android TTS and run on-device Silero VAD scoring.
+
+## Verify Checksum
+
+```bash
+sha256sum -c SHA256SUMS.txt
+```
